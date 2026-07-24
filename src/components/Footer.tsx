@@ -171,7 +171,15 @@ export default function Footer({ setCurrentPage, currentPage }: FooterProps) {
       <div className="bg-slate-950 py-6 text-xs text-slate-500 transition-colors duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-center sm:text-left">
-            &copy; {currentYear} New Mohini Medical Hall. All Rights Reserved.
+            &copy; {currentYear} New Mohini Medical Hall. All Rights Reserved. Developed by{' '}
+            <a 
+              href="https://main.webmakerit.com" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="text-emerald-500 hover:text-emerald-400 font-medium underline transition-colors"
+            >
+              WMIT
+            </a>
           </p>
           <div className="flex flex-wrap justify-center gap-4 text-[11px]">
             <span className="hover:text-white cursor-pointer transition-colors">Privacy Policy</span>
